@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Anniversary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Caveat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+
+  <header class="hero" id="home" style="--hero-img: url('images/anniv.jpg')">
+    <div class="wrap">
+      <p class="names" id="names"></p>
+      <h1>Every second with you<br>is <b>my favorite</b>.</h1>
+      <div class="counter" id="counter"></div>
+      <p class="since" id="since"></p>
+    </div>
+  </header>
+
+  <div class="celebration" id="celebration" aria-live="assertive" aria-atomic="true" hidden>
+    <canvas id="celebrationCanvas" aria-hidden="true"></canvas>
+    <div class="celebration-stage">
+      <div class="celebration-gift" aria-hidden="true">
+        <div class="gift-box"></div>
+        <div class="gift-lid">
+          <span class="gift-bow gift-bow-left"></span>
+          <span class="gift-bow gift-bow-right"></span>
+          <span class="gift-bow-knot"></span>
+        </div>
+      </div>
+      <article class="celebration-card">
+        <p class="celebration-eyebrow">A little celebration for us</p>
+        <p class="celebration-message">Happy 1st Anniversary, My Baby!</p>
+        <p class="celebration-subtitle">One beautiful year together, with so many more memories ahead.</p>
+        <p class="celebration-stars" aria-hidden="true">✦　♡　✦</p>
+      </article>
+    </div>
+  </div>
+
+  <main class="wrap" id="anniversaryContent">
+    <section class="wide memories-section">
+      <p class="eyebrow">The moments we made</p>
+      <h2>The little pieces of us</h2>
+      <p class="memories-intro">Ordinary days, favorite faces, and the memories I would choose again.</p>
+      <div class="polaroids" id="polaroids"></div>
+      <button class="see-more" id="seeMoreMemories" type="button">See all <span>→</span></button>
+    </section>
+
+    <section>
+      <h2>Reasons I love you</h2>
+      <div class="reasons-envelope-wrap">
+      <button class="mini-envelope" id="reasonEnvelope" type="button" aria-label="Open a reason">
+        <span class="mini-envelope-back"></span>
+        <span class="mini-envelope-letter">♡</span>
+        <span class="mini-envelope-front"></span>
+        <span class="mini-envelope-text">Tap to open</span>
+      </button>
+      </div>
+    </section>
+
+    <section class="song">
+      <p class="eyebrow">A song that feels like us</p>
+      <div id="featuredSpotify"></div>
+      <article class="song-story">
+        <p class="eyebrow">My little story about this song</p>
+        <p id="songStory"></p>
+      </article>
+    </section>
+
+    <section class="music-section">
+      <p class="eyebrow">Our soundtrack</p>
+      <h2>Songs that remind me of you</h2>
+      <div class="song-grid" id="songGrid">
+        <button class="see-more" id="seeAllSongs" type="button">See all <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="promises">
+      <p class="eyebrow">My promises</p>
+      <h2>What I want to always give you</h2>
+      <div class="promise-garlands" id="promiseGarlands"></div>
+    </section>
+
+    <section class="mood-letters">
+      <p class="eyebrow">Open what you need</p>
+      <h2>A letter for every feeling</h2>
+      <div class="mood-grid" id="moodGrid"></div>
+    </section>
+
+    <section class="photo-surprise">
+      <p class="eyebrow">A few moments for you</p>
+      <h2>Our photos, in a little orbit</h2>
+      <p class="stack-hint">A circle of our moments</p>
+      <div class="memory-carousel" aria-label="Our photos arranged in a rotating 3D circle">
+        <div class="memory-carousel-ring" id="memoryCarousel"></div>
+      </div>
+    </section>
+
+    <section class="letter-section">
+      <h2>A Sorry Letter</h2>
+      <button class="letter-envelope" id="openSorryLetter" type="button" aria-expanded="false" aria-controls="messageModal">
+        <span class="letter-envelope-back"></span>
+        <span class="letter-envelope-note"><strong>I'm sorry</strong><small>A letter for you</small></span>
+        <span class="letter-envelope-left"></span>
+        <span class="letter-envelope-right"></span>
+        <span class="letter-envelope-bottom"></span>
+        <span class="envelope-seal">♡</span>
+      </button>
+    </section>
+
+    <section class="letter-section">
+      <h2>A letter for you</h2>
+      <button class="letter-envelope" id="openLetter" type="button" aria-expanded="false" aria-controls="letter">
+        <span class="letter-envelope-back"></span>
+        <span class="letter-envelope-note"><strong id="envelopeName"></strong><small>A letter for you</small></span>
+        <span class="letter-envelope-left"></span>
+        <span class="letter-envelope-right"></span>
+        <span class="letter-envelope-bottom"></span>
+        <span class="envelope-seal">♡</span>
+      </button>
+    </section>
+  </main>
+
+  <footer id="foot"></footer>
+  <div class="message-modal" id="messageModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <article class="message-paper">
+      <p class="modal-eyebrow" id="modalEyebrow"></p>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+      <button class="modal-next" id="modalNext" type="button" hidden>Another reason</button>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
