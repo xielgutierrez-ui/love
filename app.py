@@ -21,7 +21,7 @@ CONFIG = {
     "unlockMonth": 11,
     "unlockDay": 30,
     "unlockHour": 20,
-    "unlockMinute": 43,
+    "unlockMinute": 42,
     "counterDays": 0,
     "counterHours": 0,
     "counterDaysDate": "2026-11-30T00:00:00",
