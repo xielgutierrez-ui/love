@@ -18,13 +18,13 @@ CONFIG = {
     "letterRecipient": "Jeylog",
     "startDate": "2025-12-01T00:00:00",  
     "unlockYear": 2026,
-    "unlockMonth": 12,
-    "unlockDay": 1,
-    "unlockHour": 0,
-    "unlockMinute": 0,
+    "unlockMonth": 11,
+    "unlockDay": 30,
+    "unlockHour": 20,
+    "unlockMinute": 43,
     "counterDays": 0,
     "counterHours": 0,
-    "counterDaysDate": "2026-12-01T00:00:00",
+    "counterDaysDate": "2026-11-30T00:00:00",
 
     "story": [
         "I never knew that one ordinary day could introduce me to someone who would become so important.",
