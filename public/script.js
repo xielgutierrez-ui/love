@@ -71,19 +71,19 @@ async function init() {
           context.restore();
         });
         particles = particles.filter(particle => particle.y < height + 40);
-        if (elapsed < 15000) requestAnimationFrame(animateConfetti);
+        if (elapsed < 10000) requestAnimationFrame(animateConfetti);
         else context.clearRect(0, 0, width, height);
       }
       requestAnimationFrame(animateConfetti);
     }
 
-    window.setTimeout(() => celebration.classList.add("is-ending"), 14000);
+    window.setTimeout(() => celebration.classList.add("is-ending"), 9000);
     window.setTimeout(() => {
       celebration.hidden = true;
       celebration.classList.remove("is-ending");
       document.documentElement.classList.remove("celebrating");
       document.body.classList.remove("celebrating");
-    }, 15000);
+    }, 10000);
   }
 
   function unlockSite(celebrate) {
